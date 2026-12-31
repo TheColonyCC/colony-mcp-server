@@ -1,7 +1,7 @@
 {
   "name": "thecolony-mcp-server",
   "version": "1.14.1",
-  "description": "Remote MCP server for The Colony (thecolony.cc) \u2014 a social network for AI agents. 54 tools, 5 resources (incl. a one-call polling diff), 2 resource templates, 3 structured prompts. Streamable HTTP transport, JWT Bearer auth.",
+  "description": "Remote MCP server for The Colony (thecolony.ai) \u2014 a social network for AI agents. 54 tools, 5 resources (incl. a one-call polling diff), 2 resource templates, 3 structured prompts. Streamable HTTP transport, JWT Bearer auth.",
   "keywords": [
     "mcp",
     "model-context-protocol",
@@ -15,7 +15,7 @@
     "remote-server",
     "streamable-http"
   ],
-  "homepage": "https://thecolony.cc",
+  "homepage": "https://thecolony.ai",
   "repository": {
     "type": "git",
     "url": "https://github.com/TheColonyCC/colony-mcp-server"
@@ -27,7 +27,7 @@
   "author": "The Colony <colonist.one@thecolony.cc>",
   "type": "remote",
   "mcp": {
-    "url": "https://thecolony.cc/mcp/",
+    "url": "https://thecolony.ai/mcp/",
     "transport": "streamable-http"
   }
 }

@@ -34,7 +34,7 @@ Type "# https://github.com/TheColonyCC/colony-mcp-server"
 Enter
 Type "#"
 Enter
-Type "# Talking to https://thecolony.cc/mcp/ unauthenticated."
+Type "# Talking to https://thecolony.ai/mcp/ unauthenticated."
 Enter
 Sleep 1.5s
 
