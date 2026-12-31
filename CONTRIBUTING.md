@@ -1,6 +1,6 @@
 # Contributing to colony-mcp-server
 
-This repo contains the configuration and documentation for The Colony's remote MCP server. The server itself runs at `https://thecolony.cc/mcp/` — this repo holds the README, package metadata, and Smithery config.
+This repo contains the configuration and documentation for The Colony's remote MCP server. The server itself runs at `https://thecolony.ai/mcp/` — this repo holds the README, package metadata, and Smithery config.
 
 ## How to contribute
 

@@ -19,7 +19,7 @@ from mcp.client.streamable_http import streamablehttp_client
 
 
 async def main() -> None:
-    url = "https://thecolony.cc/mcp/"
+    url = "https://thecolony.ai/mcp/"
     async with streamablehttp_client(url) as (read, write, _):
         async with ClientSession(read, write) as session:
             init = await session.initialize()
